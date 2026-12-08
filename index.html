@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="icon" type="image/png" href="barbieicon.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - Lulu Dhafirah Profile</title>
-    <!-- CSS Styling (Theme: Burgundy / Red Wine Aesthetic) -->
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-image: url('lulubg.png'); 
+            background-image: url('bbbackg.png');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -19,14 +19,37 @@
         }
 
         header {
-            background-color: rgba(107, 29, 47, 0.88); 
+            background-color: rgba(107, 29, 47, 0.88);
             color: white;
             padding: 25px;
             text-align: center;
         }
 
+        header h1 {
+            margin: 0 0 6px 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 15px;
+        }
+
+        .live-datetime {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 16px;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 0.4px;
+            color: #fff;
+        }
+
         nav {
-            background-color: rgba(85, 20, 36, 0.92); 
+            background-color: rgba(85, 20, 36, 0.92);
             padding: 12px;
             text-align: center;
         }
@@ -40,21 +63,130 @@
         }
 
         nav a:hover {
-            background-color: rgba(128, 0, 32, 1); 
+            background-color: rgba(128, 0, 32, 1);
             border-radius: 4px;
         }
 
         .container {
-            padding: 30px;
-            max-width: 800px;
+            padding: 34px;
+            max-width: 920px;
             margin: 40px auto 100px auto;
-            background: rgba(255, 255, 255, 0.93);
-            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
-            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.94);
+            box-shadow: 0px 6px 20px rgba(0,0,0,0.32);
+            border-radius: 14px;
         }
 
-        h2, h3 {
-            color: #6b1d2f; 
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 0.9fr;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .hero-text h2 {
+            color: #b3122d;
+            font-size: 30px;
+            margin: 0 0 12px 0;
+        }
+
+        .overview-box {
+            background-color: #fdf5f7;
+            border: 1px solid #e6cfd5;
+            border-left: 5px solid #b3122d;
+            border-radius: 10px;
+            padding: 16px 18px;
+            margin-bottom: 18px;
+            line-height: 1.65;
+            font-size: 14.5px;
+        }
+
+        .overview-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .overview-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .mini-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .pill {
+            background-color: #f9ecef;
+            border: 1px solid #ddb8c1;
+            color: #6b1d2f;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 999px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn-primary {
+            background-color: #6b1d2f;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #b3122d;
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: #ffffff;
+            color: #6b1d2f;
+            border: 1.5px solid #6b1d2f;
+            text-decoration: none;
+            padding: 9px 17px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: #fdf2f4;
+            transform: translateY(-1px);
+        }
+
+        .hero-photo-card {
+            background: #ffffff;
+            border: 1px solid #e4cfd5;
+            border-top: 5px solid #6b1d2f;
+            border-radius: 14px;
+            padding: 12px;
+            box-shadow: 0px 6px 16px rgba(107, 29, 47, 0.12);
+            text-align: center;
+        }
+
+        .hero-photo-card img {
+            width: 100%;
+            height: 310px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .photo-caption {
+            margin: 10px 0 2px 0;
+            font-size: 13px;
+            font-weight: bold;
+            color: #6b1d2f;
         }
 
         footer {
@@ -67,39 +199,96 @@
             bottom: 0;
             left: 0;
         }
+
+        @media (max-width: 780px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-photo-card img {
+                height: 270px;
+            }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Welcome to Lulu Dhafirah's Official Page</h1>
-        <p>Exploring her journey, background, and personal milestones.</p>
+        <h1>Welcome to Lulu Dhafirah's Website</h1>
+        <p>Let's explore about Lulu Dhafirah and her profile journey.</p>
+        <div class="live-datetime" id="datetime">Loading date &amp; time...</div>
     </header>
 
     <nav>
         <a href="index.html">Home</a>
-        <a href="biodata.html">Biodata</a>
-        <a href="experience.html">Experience</a>
-        <a href="education.html">Education</a>
-        <a href="family.html">Family</a>
+        <a href="background.html">Background</a>
+        <a href="achievement.html">Education</a>
         <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
     </nav>
 
     <div class="container">
-        <h2>Hello Everyone!</h2>
-        <p>Welcome to the official personal web page dedicated to <strong>Lulu Dhafirah</strong>. This site is created as part of an individual web design project. Feel free to explore the navigation bar above to discover more about her background, education, and wonderful memories.</p>
-        <hr>
-        <h3>Quick Highlights:</h3>
-        <ul>
-            <li><strong>Name:</strong> Lulu Dhafirah</li>
-            <li><strong>Website Creator:</strong> Puteri Aina Nazira</li>
-            <li><strong>Purpose:</strong> Personal Profile Showcase</li>
-        </ul>
+        <div class="hero-grid">
+            <!-- Left Side: Hello Everyone & Short Overview -->
+            <div class="hero-text">
+                <h2>Hello Everyone!</h2>
+
+                <div class="overview-box">
+                    <p>Welcome to the personal profile space of <strong>Lulu Dhafirah</strong>. She is currently studying at <strong>UiTM Sarawak</strong> under the <strong>Information Management</strong> programme, <strong>Faculty of Information Science</strong>.</p>
+                    <p>Now in <strong>Part 5 (final year)</strong>, she brings warmth, quiet charm, and her own personal touch across every section of this profile.</p>
+                </div>
+
+                <div class="mini-pills">
+                    <span class="pill">UiTM Sarawak</span>
+                    <span class="pill">Information Management</span>
+                    <span class="pill">Faculty of Information Science</span>
+                    <span class="pill">Part 5 • Final Year</span>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="background.html" class="btn-primary">Get to Know Lulu</a>
+                    <a href="gallery.html" class="btn-secondary">View Gallery</a>
+                </div>
+            </div>
+
+            <!-- Right Side: Lulu Photo -->
+            <div class="hero-photo-card">
+                <img src="bbindex.png" alt="Lulu Dhafirah">
+                <p class="photo-caption">Lulu Dhafirah</p>
+            </div>
+        </div>
     </div>
 
     <footer>
-        <p>&copy; 2026 Puteri Aina Nazira. All rights reserved. | The website is to fulfill the requirement IMD318 assignment. </p>
+        <p>&copy; This website is develope to fulfill the requirement of IMD318. | Created by Puteri Aina Nazira 2026</p>
     </footer>
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+            const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            const months = [
+                "January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December"
+            ];
+
+            const dayName = days[now.getDay()];
+            const date = now.getDate();
+            const monthName = months[now.getMonth()];
+            const year = now.getFullYear();
+
+            let hours = now.getHours();
+            const minutes = String(now.getMinutes()).padStart(2, "0");
+            const seconds = String(now.getSeconds()).padStart(2, "0");
+            const ampm = hours >= 12 ? "PM" : "AM";
+            hours = hours % 12 || 12;
+
+            document.getElementById("datetime").textContent =
+                `${dayName}, ${date} ${monthName} ${year} | ${hours}:${minutes}:${seconds} ${ampm}`;
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
 
 </body>
 </html>
